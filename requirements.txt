@@ -1,0 +1,2 @@
+# Async Log Monitoring and Analysis System Dependencies
+# This project mainly uses Python standard libraries, no additional third-party libraries required
